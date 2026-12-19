@@ -7,7 +7,9 @@ An interactive directory of seven geological assay and analytical-method referen
 Open [`index.html`](index.html) in a modern browser. The previews are embedded in the page; the seven analytical pages are maintained in separate repositories linked from the hub.
 ## 🚀 Launch Application
 
-[▶️ RUN FIRE ASSAY Pb–NiS PERIODIC TABLE](https://mohamedmahmoudelsayed.github.io/08-geological-periodic-table-series-hub/)
+[▶️ RUN Geological Assay Periodic Table Series Hub
+
+](https://mohamedmahmoudelsayed.github.io/08-geological-periodic-table-series-hub/)
 
 Open the interactive application directly in your browser.
 
